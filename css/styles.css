@@ -359,23 +359,23 @@ li {
 
 /**Contact us page**/
 
-input, textarea, label {
+input, textarea, label, select {
     border: none;
     font-family: var(--page-font);
+    margin: 16px 0;
 }
 
-input:hover {
+input:hover, select:hover {
     border: solid 1px #000;
 }
 
-#name, #email{
+#name, #email, #event, #tickets, #date {
     padding: 1rem;
 }
 
-.form-layout, .form-left, .form-right {
+form {
     display: flex;
     flex-direction: column;
-    gap: 20px;
 }
 
 .submit {
