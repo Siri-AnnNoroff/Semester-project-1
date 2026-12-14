@@ -20,7 +20,9 @@ Community science museum is the Semester Project 1 assignment at Noroff Front-en
 
 ### Improvements made for Portfolio 1
 
-@@@Siri-AnnNoroff
+- Added feilds for "event", "tickets" and "date"
+- Added JavaScript to require tickets and date to be picked where applicable, and message to be required for general questions
+- Blocked past dates and Mondays on date picker
 
 ## Built with
 
