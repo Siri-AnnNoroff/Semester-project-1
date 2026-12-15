@@ -359,6 +359,7 @@ li {
 
 /**Contact us page**/
 
+
 input, textarea, label, select {
     border: none;
     font-family: var(--page-font);
@@ -399,4 +400,10 @@ textarea {
 @keyframes spin {
     from {transform: rotate(0deg);}
     to {transform: rotate(360deg);}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card-text, .card-cosmology, .card-biology, .card-ecology, .card-evolution, .card-robotics, .spinning-logo {
+        animation-delay: none;
+    }
 }
